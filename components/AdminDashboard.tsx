@@ -1,0 +1,1 @@
+// This component has been retired. All survey data is now directly synced to Google Sheets.

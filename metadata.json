@@ -1,0 +1,5 @@
+{
+  "name": "ENSIA Career Portal Survey",
+  "description": "A professional HCI research survey portal for the ENSIA Career Portal project, featuring multi-section questions, real-time validation, progress tracking, and an admin dashboard.",
+  "requestFramePermissions": []
+}
